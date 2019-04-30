@@ -14,3 +14,10 @@ Font Colour
 NO ISSUES
 Very effective week and lots of time to complete the objectives
 
+## Review
+
+Basic HTML
+Added Name
+Added Navbar
+
+
